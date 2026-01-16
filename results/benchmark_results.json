@@ -1,0 +1,434 @@
+[
+  {
+    "operation": "insert",
+    "tree_type": "reference",
+    "dataset_size": 100,
+    "time_seconds": 8.456932846456766e-05,
+    "memory_bytes": 5717,
+    "operations_per_second": 1182461.7957312667,
+    "peak_memory_bytes": 0
+  },
+  {
+    "operation": "search",
+    "tree_type": "reference",
+    "dataset_size": 100,
+    "time_seconds": 3.6638996486241617e-05,
+    "memory_bytes": 5717,
+    "operations_per_second": 2729332.394176003,
+    "peak_memory_bytes": 0
+  },
+  {
+    "operation": "delete",
+    "tree_type": "reference",
+    "dataset_size": 100,
+    "time_seconds": 2.1374663144039612e-05,
+    "memory_bytes": 5717,
+    "operations_per_second": 1169609.0755456572,
+    "peak_memory_bytes": 0
+  },
+  {
+    "operation": "dsw_balance",
+    "tree_type": "reference",
+    "dataset_size": 100,
+    "time_seconds": 3.44306657401224e-05,
+    "memory_bytes": 5717,
+    "operations_per_second": 2904387.639634542,
+    "peak_memory_bytes": 498
+  },
+  {
+    "operation": "insert",
+    "tree_type": "array",
+    "dataset_size": 100,
+    "time_seconds": 0.00010333333436089258,
+    "memory_bytes": 5450,
+    "operations_per_second": 967741.9258605274,
+    "peak_memory_bytes": 0
+  },
+  {
+    "operation": "search",
+    "tree_type": "array",
+    "dataset_size": 100,
+    "time_seconds": 0.00012419432944928607,
+    "memory_bytes": 5450,
+    "operations_per_second": 805189.7412984087,
+    "peak_memory_bytes": 0
+  },
+  {
+    "operation": "delete",
+    "tree_type": "array",
+    "dataset_size": 100,
+    "time_seconds": 8.693100729336341e-05,
+    "memory_bytes": 5450,
+    "operations_per_second": 287584.3818953261,
+    "peak_memory_bytes": 0
+  },
+  {
+    "operation": "dsw_balance",
+    "tree_type": "array",
+    "dataset_size": 100,
+    "time_seconds": 0.00011987500086737175,
+    "memory_bytes": 5450,
+    "operations_per_second": 834202.2880203254,
+    "peak_memory_bytes": 8568
+  },
+  {
+    "operation": "insert",
+    "tree_type": "reference",
+    "dataset_size": 500,
+    "time_seconds": 0.0005476666701724753,
+    "memory_bytes": 28154,
+    "operations_per_second": 912964.0842349166,
+    "peak_memory_bytes": 0
+  },
+  {
+    "operation": "search",
+    "tree_type": "reference",
+    "dataset_size": 500,
+    "time_seconds": 0.0002556113371004661,
+    "memory_bytes": 28154,
+    "operations_per_second": 1956094.7713499845,
+    "peak_memory_bytes": 0
+  },
+  {
+    "operation": "delete",
+    "tree_type": "reference",
+    "dataset_size": 500,
+    "time_seconds": 7.687499358629186e-05,
+    "memory_bytes": 28154,
+    "operations_per_second": 1626016.3958217183,
+    "peak_memory_bytes": 0
+  },
+  {
+    "operation": "dsw_balance",
+    "tree_type": "reference",
+    "dataset_size": 500,
+    "time_seconds": 0.00014066700047502914,
+    "memory_bytes": 28154,
+    "operations_per_second": 3554493.9346933668,
+    "peak_memory_bytes": 544
+  },
+  {
+    "operation": "insert",
+    "tree_type": "array",
+    "dataset_size": 500,
+    "time_seconds": 0.0007396803363614405,
+    "memory_bytes": 29834,
+    "operations_per_second": 675967.6787672207,
+    "peak_memory_bytes": 0
+  },
+  {
+    "operation": "search",
+    "tree_type": "array",
+    "dataset_size": 500,
+    "time_seconds": 0.0005995280031735698,
+    "memory_bytes": 29834,
+    "operations_per_second": 833989.4005839201,
+    "peak_memory_bytes": 0
+  },
+  {
+    "operation": "delete",
+    "tree_type": "array",
+    "dataset_size": 500,
+    "time_seconds": 0.0003578469962424909,
+    "memory_bytes": 29834,
+    "operations_per_second": 349311.30151305,
+    "peak_memory_bytes": 0
+  },
+  {
+    "operation": "dsw_balance",
+    "tree_type": "array",
+    "dataset_size": 500,
+    "time_seconds": 0.0006233890017028898,
+    "memory_bytes": 29834,
+    "operations_per_second": 802067.4067623387,
+    "peak_memory_bytes": 35512
+  },
+  {
+    "operation": "insert",
+    "tree_type": "reference",
+    "dataset_size": 1000,
+    "time_seconds": 0.0010662360000424087,
+    "memory_bytes": 56154,
+    "operations_per_second": 937878.6684751085,
+    "peak_memory_bytes": 0
+  },
+  {
+    "operation": "search",
+    "tree_type": "reference",
+    "dataset_size": 1000,
+    "time_seconds": 0.00024930533739582944,
+    "memory_bytes": 56154,
+    "operations_per_second": 2005572.7856565511,
+    "peak_memory_bytes": 0
+  },
+  {
+    "operation": "delete",
+    "tree_type": "reference",
+    "dataset_size": 1000,
+    "time_seconds": 0.00017206967459060252,
+    "memory_bytes": 56154,
+    "operations_per_second": 1452899.824415973,
+    "peak_memory_bytes": 0
+  },
+  {
+    "operation": "dsw_balance",
+    "tree_type": "reference",
+    "dataset_size": 1000,
+    "time_seconds": 0.00029186099709477276,
+    "memory_bytes": 56154,
+    "operations_per_second": 3426288.5755690103,
+    "peak_memory_bytes": 640
+  },
+  {
+    "operation": "insert",
+    "tree_type": "array",
+    "dataset_size": 1000,
+    "time_seconds": 0.00213213899890737,
+    "memory_bytes": 64530,
+    "operations_per_second": 469012.5739984388,
+    "peak_memory_bytes": 0
+  },
+  {
+    "operation": "search",
+    "tree_type": "array",
+    "dataset_size": 1000,
+    "time_seconds": 0.000670263664990974,
+    "memory_bytes": 64530,
+    "operations_per_second": 745975.0932593567,
+    "peak_memory_bytes": 0
+  },
+  {
+    "operation": "delete",
+    "tree_type": "array",
+    "dataset_size": 1000,
+    "time_seconds": 0.0007557639958880221,
+    "memory_bytes": 64530,
+    "operations_per_second": 330791.09531574097,
+    "peak_memory_bytes": 0
+  },
+  {
+    "operation": "dsw_balance",
+    "tree_type": "array",
+    "dataset_size": 1000,
+    "time_seconds": 0.001470583665650338,
+    "memory_bytes": 64530,
+    "operations_per_second": 680002.1130098496,
+    "peak_memory_bytes": 79064
+  },
+  {
+    "operation": "insert",
+    "tree_type": "reference",
+    "dataset_size": 2000,
+    "time_seconds": 0.0029164723334057876,
+    "memory_bytes": 112154,
+    "operations_per_second": 685759.9769048545,
+    "peak_memory_bytes": 0
+  },
+  {
+    "operation": "search",
+    "tree_type": "reference",
+    "dataset_size": 2000,
+    "time_seconds": 0.00023805566888768226,
+    "memory_bytes": 112154,
+    "operations_per_second": 2100349.058420896,
+    "peak_memory_bytes": 0
+  },
+  {
+    "operation": "delete",
+    "tree_type": "reference",
+    "dataset_size": 2000,
+    "time_seconds": 0.00038154199622416246,
+    "memory_bytes": 112154,
+    "operations_per_second": 1310471.7303681597,
+    "peak_memory_bytes": 0
+  },
+  {
+    "operation": "dsw_balance",
+    "tree_type": "reference",
+    "dataset_size": 2000,
+    "time_seconds": 0.0006514720056050768,
+    "memory_bytes": 112154,
+    "operations_per_second": 3069970.7474650918,
+    "peak_memory_bytes": 640
+  },
+  {
+    "operation": "insert",
+    "tree_type": "array",
+    "dataset_size": 2000,
+    "time_seconds": 0.004605930667215337,
+    "memory_bytes": 132554,
+    "operations_per_second": 434222.7759171121,
+    "peak_memory_bytes": 0
+  },
+  {
+    "operation": "search",
+    "tree_type": "array",
+    "dataset_size": 2000,
+    "time_seconds": 0.0006199026684043929,
+    "memory_bytes": 132554,
+    "operations_per_second": 806578.2347525329,
+    "peak_memory_bytes": 0
+  },
+  {
+    "operation": "delete",
+    "tree_type": "array",
+    "dataset_size": 2000,
+    "time_seconds": 0.0015085413324413821,
+    "memory_bytes": 132554,
+    "operations_per_second": 331446.00631579227,
+    "peak_memory_bytes": 0
+  },
+  {
+    "operation": "dsw_balance",
+    "tree_type": "array",
+    "dataset_size": 2000,
+    "time_seconds": 0.003109972341917455,
+    "memory_bytes": 132554,
+    "operations_per_second": 643092.5359184702,
+    "peak_memory_bytes": 163608
+  },
+  {
+    "operation": "insert",
+    "tree_type": "reference",
+    "dataset_size": 5000,
+    "time_seconds": 0.007126749992797461,
+    "memory_bytes": 280154,
+    "operations_per_second": 701582.0682713961,
+    "peak_memory_bytes": 0
+  },
+  {
+    "operation": "search",
+    "tree_type": "reference",
+    "dataset_size": 5000,
+    "time_seconds": 0.00025245832997219014,
+    "memory_bytes": 280154,
+    "operations_per_second": 1980524.865450382,
+    "peak_memory_bytes": 0
+  },
+  {
+    "operation": "delete",
+    "tree_type": "reference",
+    "dataset_size": 5000,
+    "time_seconds": 0.001017846996546723,
+    "memory_bytes": 280154,
+    "operations_per_second": 1228082.4173386656,
+    "peak_memory_bytes": 0
+  },
+  {
+    "operation": "dsw_balance",
+    "tree_type": "reference",
+    "dataset_size": 5000,
+    "time_seconds": 0.0016558053369711463,
+    "memory_bytes": 280154,
+    "operations_per_second": 3019678.635138455,
+    "peak_memory_bytes": 640
+  },
+  {
+    "operation": "insert",
+    "tree_type": "array",
+    "dataset_size": 5000,
+    "time_seconds": 0.014667402666721804,
+    "memory_bytes": 302098,
+    "operations_per_second": 340891.9843282322,
+    "peak_memory_bytes": 0
+  },
+  {
+    "operation": "search",
+    "tree_type": "array",
+    "dataset_size": 5000,
+    "time_seconds": 0.0006410969993642842,
+    "memory_bytes": 302098,
+    "operations_per_second": 779913.180838162,
+    "peak_memory_bytes": 0
+  },
+  {
+    "operation": "delete",
+    "tree_type": "array",
+    "dataset_size": 5000,
+    "time_seconds": 0.004145694663748145,
+    "memory_bytes": 302098,
+    "operations_per_second": 301517.6228318436,
+    "peak_memory_bytes": 0
+  },
+  {
+    "operation": "dsw_balance",
+    "tree_type": "array",
+    "dataset_size": 5000,
+    "time_seconds": 0.0083788756649786,
+    "memory_bytes": 302098,
+    "operations_per_second": 596738.7749765315,
+    "peak_memory_bytes": 344856
+  },
+  {
+    "operation": "insert",
+    "tree_type": "reference",
+    "dataset_size": 10000,
+    "time_seconds": 0.014012305332774607,
+    "memory_bytes": 560154,
+    "operations_per_second": 713658.4425269498,
+    "peak_memory_bytes": 0
+  },
+  {
+    "operation": "search",
+    "tree_type": "reference",
+    "dataset_size": 10000,
+    "time_seconds": 0.00024302767027014246,
+    "memory_bytes": 560154,
+    "operations_per_second": 2057378.8961734877,
+    "peak_memory_bytes": 0
+  },
+  {
+    "operation": "delete",
+    "tree_type": "reference",
+    "dataset_size": 10000,
+    "time_seconds": 0.002335235660818095,
+    "memory_bytes": 560154,
+    "operations_per_second": 1070555.765290165,
+    "peak_memory_bytes": 0
+  },
+  {
+    "operation": "dsw_balance",
+    "tree_type": "reference",
+    "dataset_size": 10000,
+    "time_seconds": 0.0035649029984294125,
+    "memory_bytes": 560154,
+    "operations_per_second": 2805125.4141853773,
+    "peak_memory_bytes": 640
+  },
+  {
+    "operation": "insert",
+    "tree_type": "array",
+    "dataset_size": 10000,
+    "time_seconds": 0.0307892359996913,
+    "memory_bytes": 607362,
+    "operations_per_second": 324788.8320483257,
+    "peak_memory_bytes": 0
+  },
+  {
+    "operation": "search",
+    "tree_type": "array",
+    "dataset_size": 10000,
+    "time_seconds": 0.0006176666647661477,
+    "memory_bytes": 607362,
+    "operations_per_second": 809498.1136618453,
+    "peak_memory_bytes": 0
+  },
+  {
+    "operation": "delete",
+    "tree_type": "array",
+    "dataset_size": 10000,
+    "time_seconds": 0.008533277665264904,
+    "memory_bytes": 607362,
+    "operations_per_second": 292970.66122392385,
+    "peak_memory_bytes": 0
+  },
+  {
+    "operation": "dsw_balance",
+    "tree_type": "array",
+    "dataset_size": 10000,
+    "time_seconds": 0.01680145833233837,
+    "memory_bytes": 607362,
+    "operations_per_second": 595186.429784648,
+    "peak_memory_bytes": 696856
+  }
+]
